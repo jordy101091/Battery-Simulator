@@ -1,0 +1,10 @@
+{
+  "domain": "sim_3phase_battery",
+  "name": "BatteryLabs 3-Phase",
+  "version": "2.0.0",
+  "documentation": "",
+  "config_flow": true,
+  "dependencies": [],
+  "codeowners": ["Jordy Kleian"],
+  "iot_class": "local_polling"
+}
